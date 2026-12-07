@@ -1,8 +1,8 @@
 {
-  "lauf": "2026-11-07T10:40:50Z",
-  "ergebnis": "neu veröffentlicht",
-  "quelle": "osm.20261027.versatiles",
-  "tag": "grundkarte-2026-10-27",
+  "lauf": "2026-12-07T14:10:20Z",
+  "ergebnis": "fehlgeschlagen",
+  "quelle": "",
+  "tag": "",
   "anlass": "schedule",
-  "protokoll": "https://github.com/Sky7677/reiseanzeige-grundkarte/actions/runs/42364876024"
+  "protokoll": "https://github.com/Sky7677/reiseanzeige-grundkarte/actions/runs/47838644234"
 }
